@@ -48,3 +48,4 @@ __pycache__/
 .venv/
 .pytest_cache/
 .DS_Store
+Connections.csv
