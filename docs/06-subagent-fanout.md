@@ -60,3 +60,6 @@ Fill the templates in `prompts/` and paste them as the subagent prompt.
 - Skip when the core stack is something the factsheet never mentions.
 - When skipping, check the same company's other open roles (same ATS endpoint) and suggest the best match, for example an SDE-1 next to an SDE-2, or a backend role next to a frontend one.
 - Record the decision and the one-line reason at the top of `answers.txt`.
+## Hiring-manager review (Tier 1 roles only)
+
+Run `prompts/hiring-manager-review.md` for **Tier 1 roles only**, because it costs a full extra subagent pass.
